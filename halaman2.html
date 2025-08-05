@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Maafkan Aku</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    #tidak {
+      position: absolute;
+      transition: all 0.3s ease;
+    }
+  </style>
+</head>
+<body class="center">
+  <div class="box">
+    <h2>Maafiin Aku bro</h2>
+    <img src="img/fotomaaf.jpg" alt="Foto Saya" class="photo"><br><br>
+    <a href="halaman3.html" class="btn">Maafkan</a>
+    <button id="tidak" class="btn" style="left: 50%; top: 60%;">Tidak</button>
+  </div>
+
+  <script>
+    const btnTidak = document.getElementById('tidak');
+    btnTidak.addEventListener('mouseover', () => {
+      const x = Math.floor(Math.random() * (window.innerWidth - 100));
+      const y = Math.floor(Math.random() * (window.innerHeight - 50));
+      btnTidak.style.left = x + 'px';
+      btnTidak.style.top = y + 'px';
+    });
+  </script>
+</body>
+</html>
